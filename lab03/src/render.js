@@ -35,4 +35,8 @@ export function menuList(items) {
 // Task 7 — "all" returns the whole menu; "drink", "food" or "dessert" returns only that category.
 export function filterMenu(menu, category) {
   // TODO Task 7
+  if (category === "all") {
+    return menu;
+  }
+  return menu.filter((item) => item.category === category);
 }
