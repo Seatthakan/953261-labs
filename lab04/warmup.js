@@ -33,10 +33,10 @@ function itemRoute(app) {
 
 // ---------- Bug 3: the wrong route answers ----------
 function todayRoute(app) {
-  app.get("/menu/:id", (req, res) => {
+  app.get("/menu/today", (req, res) => {
     res.send("Today: Khao Soi");
   });
-  app.get("/menu/today", (req, res) => {
+  app.get("/menu/:id", (req, res) => {
     res.send(`Menu item ${req.params.id}`);
   });
 }
