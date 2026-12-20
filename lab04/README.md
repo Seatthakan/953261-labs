@@ -2,9 +2,9 @@
 
 | | |
 |---|---|
-| **Name** | _your full name_ |
-| **Nickname** | _your nickname_ |
-| **Student ID** | _6xxxxxxxx_ |
+| **Name** | _Seatthakan Sangkla_ |
+| **Nickname** | _Munic_ |
+| **Student ID** | _692115043_ |
 | **Section** | 701 |
 
 ## How to run
@@ -12,7 +12,7 @@
 ```bash
 cd lab04
 npm install      # once, after git clone: downloads Express into node_modules
-npm run warmup   # Part B
+npm run warmup   # Part B 
 npm test         # Part C (and Task 8)
 npm start        # http://localhost:3000   (stop with Ctrl + C)
 ```
