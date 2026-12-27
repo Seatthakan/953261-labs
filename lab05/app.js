@@ -33,6 +33,15 @@ app.get("/menu", (req, res) => {
 // Task 4 — GET /menu/F01 → render views/item.ejs with { title: item.name, item }
 //          unknown id    → status 404, render views/404.ejs with { title: "Not found" }
 // TODO
+app.get("/menu/:id", (req, res) => {
+  const item = menu.find((i) => i.id === req.params.id);
+
+  if (!item) {
+    return res.status(404).render("404", { title: "Not found" });
+  }
+
+  res.render("item", { title: item.name, item });
+});
 
 // Task 6 (solo) — GET /about → render views/about.ejs with { title: "About", shop }
 // TODO
